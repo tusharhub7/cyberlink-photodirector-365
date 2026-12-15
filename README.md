@@ -75,3 +75,4 @@ Yes, but preview rendering will be slower during the export. To avoid memory pre
 CyberLink, PhotoDirector, and the PhotoDirector logo are trademarks of CyberLink Corp. This page documents release history for CyberLink PhotoDirector 365 on Windows and is not affiliated with or endorsed by CyberLink Corp.
 
 <!-- m:2a536db85f -->
+
